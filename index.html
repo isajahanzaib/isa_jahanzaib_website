@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>isa JAHANZAIB</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">ISA JAHANZAIB</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <div class="loading-text">Loading<span class="dots"></span></div>
+        </div>
+    </div>
+
+    <header>
+        <a href="#landing" class="logo">ISA JAHANZAIB</a>
+        <div class="nav-tagline">Ambition Starts Here</div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#photography">Photography</a></li>
+                <li><a href="#development">Development</a></li>
+                <li><a href="#ai">AI</a></li>
+                <li><a href="#teams">Companies</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Landing Hero Section -->
+        <section id="landing" class="landing-section">
+            <div class="landing-content">
+                <h1>ISA JAHANZAIB</h1>
+                <p>Ambition Starts Here</p>
+            </div>
+            <div class="scroll-indicator">
+                <p>Keep Scrolling</p>
+                <div class="arrow-down">↓</div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="assets%20and%20videos/about_portrait.jpg" alt="About Isa Jhansib">
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I am ISA JAHANZAIB a young entrepreneur, photographer, web developer, and digital artist,
+                        driven
+                        by the pursuit of greatness and a legacy that most people only dream of.
+
+                        I grew up in Karachi, Pakistan, in a household that embraced a different approach to learning. I
+                        was homeschooled, with my studies focused on computers, AI, web development, and the skills that
+                        shape the future far beyond the traditional school curriculum. My father was one of the first
+                        to recognize the limitations of conventional schooling and believed in empowering children
+                        through homeschooling when possible.
+
+                        From a young age, I combined structured learning with realworld skills. Alongside my
+                        computer focused studies, I worked with tutors to master the basics English, math, science,
+                        and more giving me a strong foundation while pursuing my passions.
+
+                        This unique upbringing helped me mature quickly and shaped my vision: to turn Isa Jhansib into a
+                        name synonymous with creativity, innovation, and excellence. Every project I undertake is a step
+                        toward that dream, blending artistry, technology, and ambition to create work that stands out
+                        and makes an impact.</p>
+                    <p>With expertise spanning visual storytelling, web and app development, and AI integration, I bring
+                        a unique perspective that bridges creativity and technology. Every project is an opportunity to
+                        push boundaries and create something meaningful.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Cinematic Video Section (Scroll Controlled) -->
+        <section id="video-section" class="video-section">
+            <video class="scroll-video" muted playsinline preload="auto">
+                <source src="assets%20and%20videos/Sequence%2001_7.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <button id="skip-video-btn" class="skip-btn">Skip Animation</button>
+            <h2 class="video-overlay-title">PHOTOGRAPHY</h2>
+        </section>
+
+        <!-- 4. Photography Intro Text -->
+        <section id="photography" class="intro-text">
+            <p>Photography has been part of my life for as long as I can remember. My passion began before I was even
+                four years old, inspired by my father, a Wildlife photographer. Watching him capture moments made
+                something click inside me it felt natural, almost instinctive, as if the love for photography was part
+                of my DNA.
+
+                I still have a picture of myself holding a toy camera as a toddler. Years later, that same passion
+                evolved into professional shoots and event photography.
+
+                My journey truly began when I decided to save money for my first real camera. I asked myself: How do I
+                earn it? So I combined two of my passions cars and photography. I started knocking on my neighbors’
+                doors, offering to photograph their cars. Sometimes they paid, sometimes they didn’t. But I kept going.
+                That persistence shaped not only my skills, but my mindset.
+
+                To me, photography is more than images it’s emotion without words. It’s capturing energy, movement,
+                atmosphere, and storytelling in a single frame. Every shot I take reflects discipline, creativity, and a
+                cinematic perspective built from years of dedication.</p>
+        </section>
+
+        <!-- 5. Photography Gallery -->
+        <section id="gallery" class="photo-gallery">
+            <div class="grid-container">
+                <!-- Row 1 -->
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/_MG_0620.jpg" alt="Gallery Image 1" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/_MG_0971.jpg" alt="Gallery Image 2" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/_MG_1089.jpg" alt="Gallery Image 3" loading="lazy">
+                </div>
+
+                <!-- Row 2 -->
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/_MG_2881.jpg" alt="Gallery Image 4" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/_MG_4081.jpg" alt="Gallery Image 5" loading="lazy">
+                </div>
+                <!-- Corrected path for long file name -->
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/long_MG_4104_sharpened.jpg" alt="Gallery Image 6" loading="lazy">
+                </div>
+
+                <!-- Row 3 -->
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/IMG_1969.jpg" alt="Gallery Image 7" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/IMG_2251.jpg" alt="Gallery Image 8" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets%20and%20videos/ig%20banner.jpg" alt="Gallery Image 9" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Instagram Button -->
+            <div class="gallery-btn-container">
+                <a href="https://www.instagram.com/isajahanzaib1?igsh=bG9oMjJkdng5OG81" target="_blank"
+                    id="gallery-insta-btn">More pictures on Instagram</a>
+            </div>
+        </section>
+
+        <!-- 5.5. Programming Particles Divider -->
+        <section id="programming-particles">
+            <div id="prog-canvas-container"></div>
+            <h2 class="prog-title">PROGRAMMING</h2>
+        </section>
+
+        <!-- 6. Development Section -->
+        <section id="development" class="development-section">
+            <div class="dev-content">
+                <div class="dev-animation">
+                    <div id="sphere-container" class="rect-animation-container"></div>
+                    <!-- Text removed -->
+                </div>
+                <div class="dev-text">
+                    <h2>Development</h2>
+                    <p>My development journey began alongside my homeschooling experience. I’ve always been curious
+                        about how things work. As a child, I would take toys apart just to understand them — and then
+                        rebuild them into something new. That instinct to break down systems and recreate them never
+                        left me.
+
+                        Computers became my playground. I wasn’t just interested in using them I wanted to understand
+                        their roots. How they worked. How code transforms ideas into reality.
+
+                        The moment I created my first working project, something shifted. Seeing an idea that once
+                        existed only in my mind become a functioning digital product was addictive in the best way.
+                        That spark turned into a deep passion for development.
+
+                        Today, I build websites and digital experiences that are not only visually striking but
+                        structured, efficient, and future-ready. Every project I develop is more than code it’s a
+                        translation of emotion, logic, and creativity into something real and impactful.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. AI Section -->
+        <section id="ai" class="ai-section">
+            <div class="ai-content">
+                <div class="ai-animation">
+                    <div id="brain-container" class="rect-animation-container"></div>
+                    <!-- Placeholder removed -->
+                </div>
+                <div class="ai-text">
+                    <h2>AI Integration</h2>
+                    <p>My interest in AI grew naturally from my development journey. When you explore the roots of
+                        technology, you eventually encounter artificial intelligence and it changes how you see
+                        possibility.
+
+                        AI is astonishing. It has the power to transform ideas that once felt impossible into tangible
+                        realities. It accelerates creativity, enhances productivity, and opens doors that didn’t exist
+                        before.
+
+                        But I also understand that AI is a tool. Like any powerful tool, it can be used responsibly to
+                        create value or carelessly in ways that harm. My focus is on using AI ethically and
+                        strategically, integrating it into projects in ways that enhance human creativity rather than
+                        replace it.
+
+                        For me, AI isn’t just automation. It’s amplification. It allows imagination to scale.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Companies and Organizations -->
+        <section id="teams" class="teams-section">
+            <h2>Companies and Organizations</h2>
+            <div class="teams-container">
+                <div class="team-card">
+                    <img src="assets and videos/black Syndicate (only the mustache ).png" alt="Black Syndicate Logo"
+                        class="team-logo">
+                    <h3>Black Syndicate</h3>
+                    <p>What Black Syndicate Is
+
+                        Black Syndicate is a founder led collective built to turn disciplined ambition into structured
+                        power.
+
+                        I founded Black Syndicate because scattered talent wastes potential.
+                        Too many capable people grind alone, build alone, and plateau alone.
+                        There was no structure to compound influence only isolated effort.
+
+                        Black Syndicate was built to change that.
+
+                        It brings serious operators under one name and one direction so that everything built adds
+                        weight reputation, leverage, capital, and longterm position.
+
+                        This isn’t a casual network.
+                        It’s a controlled ecosystem.
+
+                        Each member builds independently, but under a shared identity that protects standards, protects
+                        the brand, and protects the future.
+
+                        The goal is simple:
+
+                        Create powerful individuals.
+                        Unify them under one structure.
+                        Scale wealth and influence deliberately.</p>
+                    <span class="card-status">Website Under Development</span>
+                </div>
+                <div class="team-card">
+                    <img src="assets and videos/pixelistan.png" alt="Pixelistan Logo" class="team-logo">
+                    <h3>pixelistan</h3>
+                    <p>Pixelistan is a digital company focused on creativity, technology, and intelligent systems.
+
+                        Currently operating across photography, web development, and AI automation, Pixelistan is built
+                        with a broader vision in mind — to evolve alongside the digital world and expand into new forms
+                        of innovation as they emerge.
+
+                        Rather than being defined by a single service, Pixelistan exists as a growing ecosystem of
+                        ideas. Wherever pixels, screens, and intelligent technology intersect, Pixelistan builds.</p>
+                    <span class="card-status">Website Under Development</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Projects Section -->
+        <section id="projects" class="projects-section">
+            <h2>Projects</h2>
+            <div class="grid-container">
+                <!-- Row 1 -->
+                <div class="grid-item">
+                    <div class="image-placeholder in-development">In Development</div>
+                </div>
+                <div class="grid-item">
+                    <div class="image-placeholder in-development">In Development</div>
+                </div>
+                <div class="grid-item">
+                    <div class="image-placeholder in-development">In Development</div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="grid-item">
+                    <div class="image-placeholder in-development">In Development</div>
+                </div>
+                <div class="grid-item">
+                    <div class="image-placeholder in-development">In Development</div>
+                </div>
+                <div class="grid-item">
+                    <div class="image-placeholder in-development">In Development</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch and Additional links </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div id="phone-icon" class="particle-icon"></div>
+                        <p>+xx (xxx) xxx-xxxx</p>
+                    </div>
+                    <div class="contact-item">
+                        <div id="email-icon" class="particle-icon"></div>
+                        <p>isajahanzaib@gmail.com</p>
+                    </div>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/isajahanzaib1?igsh=bG9oMjJkdng5OG81" target="_blank"
+                        class="social-icon-wrapper">
+                        <div id="instagram-icon" class="particle-icon"></div>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://open.spotify.com/user/31pqrcbj2mgy2yl3vrfk4mbg7iqm?si=d67fa051d83c4ea0"
+                        target="_blank" class="social-icon-wrapper">
+                        <div id="spotify-icon" class="particle-icon"></div>
+                        <span>Spotify</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scroll to Top Button -->
+        <div class="scroll-top-container">
+            <button id="scroll-top-btn">Scroll Back to Top &uarr;</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-left">
+            <h3>ISA JAHANZAIB</h3>
+        </div>
+        <div class="footer-center">
+            <img src="assets and videos/black Syndicate (only the mustache ).png" alt="Black Syndicate"
+                class="footer-logo">
+            <p>&copy; 2026 Isa Jahanzaib. All rights reserved.</p>
+            <img src="assets and videos/pixelistan.png" alt="Pixelistan" class="footer-logo">
+        </div>
+        <div class="footer-right">
+            <a href="mailto:isajahanzaib@gmail.com">isajahanzaib@gmail.com</a>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+    <!-- Email Modal -->
+    <div id="email-modal" class="modal-overlay">
+        <div class="modal-content email-modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Send an Email</h2>
+
+            <div class="input-group email-addr-group">
+                <input type="email" id="sender-email" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="email-message-template">
+                <p>Hello Isa,</p>
+                <div class="input-group">
+                    <span>my name is</span>
+                    <input type="text" id="sender-name" placeholder="[Your Name]" required>
+                </div>
+                <div class="input-group">
+                    <span>I would like to work with you regarding</span>
+                    <input type="text" id="contact-reason" placeholder="[Project/Topic]" required>
+                </div>
+            </div>
+
+            <div class="email-form-footer">
+                <button id="send-email-btn" class="primary-btn">Send Message</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Phone Modal -->
+    <div id="phone-modal" class="modal-overlay">
+        <div class="modal-content phone-modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Contact by Phone</h2>
+            <div class="phone-display">
+                <span id="phone-number-text">+xx (xxx) xxx-xxxx</span>
+            </div>
+            <div class="phone-options">
+                <button id="copy-phone-btn" class="primary-btn secondary-btn">Copy Number</button>
+                <button id="call-phone-btn" class="primary-btn">Call Now</button>
+            </div>
+            <div id="copy-feedback" class="copy-feedback">Number Copied!</div>
+        </div>
+    </div>
+
+</body>
+
+</html>
